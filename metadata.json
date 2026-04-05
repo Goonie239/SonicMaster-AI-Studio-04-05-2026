@@ -1,0 +1,5 @@
+{
+  "name": "SonicMaster AI Studio",
+  "description": "Professional AI-powered audio analysis and mastering suite curated by Goonie Finesse. Features A/B comparison, music generation, and deep engineering metrics.",
+  "requestFramePermissions": ["microphone"]
+}
